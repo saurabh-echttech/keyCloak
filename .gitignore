@@ -1,0 +1,8 @@
+# Keycloak ignore file 
+*.log 
+*.tmp 
+data/ 
+logs/ 
+tmp/ 
+.DS_Store 
+*.class 
